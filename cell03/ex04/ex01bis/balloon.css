@@ -1,0 +1,19 @@
+html, body {
+	height: 100%;
+	margin: 0;
+}
+
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: #fdf8f3;
+}
+
+#balloon {
+	width: 200px;
+	height: 200px;
+	background-color: red;
+	border-radius: 50%;
+	cursor: pointer;
+}

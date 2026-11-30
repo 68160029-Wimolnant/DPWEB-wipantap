@@ -1,0 +1,27 @@
+html, body {
+	height: 100%;
+	margin: 0;
+}
+
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: #fdf8f3;
+	font-family: Arial, sans-serif;
+	transition: background-color 0.3s;
+}
+
+#colorButton {
+	padding: 15px 30px;
+	border: none;
+	border-radius: 10px;
+	background-color: #a0522d;
+	color: white;
+	font-size: 1.2em;
+	cursor: pointer;
+}
+
+#colorButton:hover {
+	background-color: #5c3317;
+}
